@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "en",
+  "locales": ["en", "zh-Hans", "fr", "es", "ru", "ar"],
+  "safety": {
+    "en": "Move only within a comfortable range. Stop if you feel pain, dizziness, or numbness. Beyond 6m is not a medical device.",
+    "zh-Hans": "只在舒适范围内活动。如有疼痛、眩晕或麻木，请停止。「六米之外」不是医疗设备。",
+    "fr": "Bougez sans forcer. Arrêtez en cas de douleur, de vertige ou d'engourdissement. Beyond 6m n'est pas un dispositif médical.",
+    "es": "Muévete sin forzar. Detente si sientes dolor, mareo o adormecimiento. Beyond 6m no es un dispositivo médico.",
+    "ru": "Двигайтесь без усилия. Прекратите при боли, головокружении или онемении. Beyond 6m не является медицинским прибором.",
+    "ar": "تحرّك ضمن نطاق مريح. توقّف عند الشعور بألم أو دوار أو تنميل. Beyond 6m ليس جهازًا طبيًا."
+  },
+  "categories": {
+    "eyes": {
+      "en": "Eyes",
+      "zh-Hans": "眼睛",
+      "fr": "Yeux",
+      "es": "Ojos",
+      "ru": "Глаза",
+      "ar": "العينان"
+    },
+    "neck": {
+      "en": "Neck",
+      "zh-Hans": "颈部",
+      "fr": "Nuque",
+      "es": "Cuello",
+      "ru": "Шея",
+      "ar": "الرقبة"
+    },
+    "shoulders": {
+      "en": "Shoulders",
+      "zh-Hans": "肩部",
+      "fr": "Épaules",
+      "es": "Hombros",
+      "ru": "Плечи",
+      "ar": "الكتفان"
+    },
+    "wrists": {
+      "en": "Wrists",
+      "zh-Hans": "手腕",
+      "fr": "Poignets",
+      "es": "Muñecas",
+      "ru": "Запястья",
+      "ar": "الرسغان"
+    },
+    "back": {
+      "en": "Back",
+      "zh-Hans": "背部",
+      "fr": "Dos",
+      "es": "Espalda",
+      "ru": "Спина",
+      "ar": "الظهر"
+    },
+    "legs": {
+      "en": "Legs & hips",
+      "zh-Hans": "腿与髋",
+      "fr": "Jambes et hanches",
+      "es": "Piernas y caderas",
+      "ru": "Ноги и бёдра",
+      "ar": "الساقان والوركان"
+    },
+    "breath": {
+      "en": "Breath",
+      "zh-Hans": "呼吸",
+      "fr": "Respiration",
+      "es": "Respiración",
+      "ru": "Дыхание",
+      "ar": "التنفس"
+    },
+    "posture": {
+      "en": "Posture",
+      "zh-Hans": "姿态",
+      "fr": "Posture",
+      "es": "Postura",
+      "ru": "Осанка",
+      "ar": "الوقفة"
+    }
+  },
+  "evidence": {
+    "aoa-20-20-20": {
+      "title": "The 21st Century Eye: Three Ways to Protect Your Vision",
+      "publisher": "American Optometric Association",
+      "url": "https://www.aoa.org/about-the-aoa/press-room/press-releases/the-21st-century-eye-three-ways-to-protect-your-vision",
+      "strength": "expert",
+      "note": "The 20-20-20 rule (every 20 minutes, look 20 feet away for 20 seconds) is the AOA's standard advice for digital eye strain."
+    },
+    "osha-workprocess": {
+      "title": "Computer Workstations eTool — Work Process and Recognition",
+      "publisher": "U.S. Occupational Safety and Health Administration",
+      "url": "https://www.osha.gov/etools/computer-workstations/work-process",
+      "strength": "moderate",
+      "note": "Short, frequent rest breaks with standing, stretching and movement are recommended for high-repetition or static computer work."
+    },
+    "niosh-breaks": {
+      "title": "Strategic rest breaks reduce VDT discomfort without impairing productivity",
+      "publisher": "NIOSH / Ergonomics (2000), cited by OSHA",
+      "url": "https://www.osha.gov/etools/computer-workstations/references",
+      "strength": "moderate",
+      "note": "Short strategically spaced rest breaks reduced eyestrain and musculoskeletal discomfort in VDT operators."
+    },
+    "albulescu-2022": {
+      "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks",
+      "publisher": "PLoS ONE 17(8): e0272460, 2022",
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "strength": "moderate",
+      "note": "Micro-breaks have a small but reliable positive effect on well-being and performance; effects depend on break length and activity."
+    },
+    "dunstan-2012": {
+      "title": "Breaking up prolonged sitting reduces postprandial glucose and insulin responses",
+      "publisher": "Diabetes Care 35(5):976-983, 2012",
+      "url": "https://doi.org/10.2337/dc11-1931",
+      "strength": "strong",
+      "note": "Interrupting prolonged sitting with short bouts of walking improved postprandial glucose and insulin in overweight adults."
+    },
+    "who-2020": {
+      "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+      "publisher": "World Health Organization, 2020",
+      "url": "https://www.who.int/publications/i/item/9789240015128",
+      "strength": "strong",
+      "note": "Adults should limit sedentary time and replace it with activity of any intensity; some activity is better than none."
+    },
+    "zaccaro-2018": {
+      "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing",
+      "publisher": "Frontiers in Human Neuroscience, 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30245619/",
+      "strength": "moderate",
+      "note": "Slow breathing around six breaths per minute is associated with increased heart-rate variability and parasympathetic activity."
+    },
+    "cornell-ergo": {
+      "title": "CUErgo — Cornell University Ergonomics Web",
+      "publisher": "Cornell University",
+      "url": "https://ergo.human.cornell.edu/",
+      "strength": "expert",
+      "note": "Workstation guidance recommends changing posture regularly and taking short stretch breaks throughout the day."
+    }
+  },
+  "exercises": [
+    {
+      "id": "eyes-far",
+      "category": "eyes",
+      "minSeconds": 10,
+      "evidence": ["aoa-20-20-20"],
+      "title": {
+        "en": "Look far",
+        "zh-Hans": "看向远处",
+        "fr": "Regarder au loin",
+        "es": "Mirar a lo lejos",
+        "ru": "Взгляд вдаль",
+        "ar": "انظر إلى البعيد"
+      },
+      "instruction": {
+        "en": "Look at something at least 6 metres away. Blink slowly until the timer ends.",
+        "zh-Hans": "看向至少 6 米外的一个点，慢慢眨眼，直到计时结束。",
+        "fr": "Regardez un point à au moins 6 mètres. Clignez lentement des yeux jusqu'à la fin du minuteur.",
+        "es": "Mira un punto a al menos 6 metros. Parpadea despacio hasta que termine el temporizador.",
+        "ru": "Смотрите на точку не ближе 6 метров. Медленно моргайте, пока не закончится таймер.",
+        "ar": "انظر إلى نقطة تبعد ستة أمتار على الأقل. وامض ببطء حتى ينتهي المؤقت."
+      }
+    },
+    {
+      "id": "eyes-blink",
+      "category": "eyes",
+      "minSeconds": 15,
+      "evidence": ["aoa-20-20-20", "niosh-breaks"],
+      "title": {
+        "en": "Blink reset",
+        "zh-Hans": "眨眼放松",
+        "fr": "Réinitialiser le clignement",
+        "es": "Parpadeo consciente",
+        "ru": "Моргание",
+        "ar": "رمش واعٍ"
+      },
+      "instruction": {
+        "en": "Blink fully ten times, then close your eyes and breathe until the timer ends.",
+        "zh-Hans": "完整眨眼十次，然后闭眼呼吸，直到计时结束。",
+        "fr": "Clignez complètement des yeux dix fois, puis fermez les yeux et respirez jusqu'à la fin.",
+        "es": "Parpadea por completo diez veces, luego cierra los ojos y respira hasta que termine.",
+        "ru": "Полностью моргните десять раз, затем закройте глаза и дышите до конца таймера.",
+        "ar": "أغمض عينيك وافتحهما بالكامل عشر مرات، ثم أغمضهما وتنفّس حتى ينتهي المؤقت."
+      }
+    },
+    {
+      "id": "neck-tuck",
+      "category": "neck",
+      "minSeconds": 20,
+      "evidence": ["osha-workprocess", "cornell-ergo"],
+      "title": {
+        "en": "Chin tuck",
+        "zh-Hans": "收下巴",
+        "fr": "Menton rentré",
+        "es": "Mentón hacia atrás",
+        "ru": "Подбородок назад",
+        "ar": "سحب الذقن"
+      },
+      "instruction": {
+        "en": "Sit tall. Draw your chin straight back five times, holding each for three seconds.",
+        "zh-Hans": "坐直。下巴水平后收五次，每次保持三秒。",
+        "fr": "Tenez-vous droit. Rentrez le menton cinq fois, en tenant trois secondes.",
+        "es": "Siéntate erguido. Lleva el mentón hacia atrás cinco veces, manteniendo tres segundos.",
+        "ru": "Сядьте прямо. Отведите подбородок назад пять раз, задерживаясь на три секунды.",
+        "ar": "اجلس منتصبًا. اسحب ذقنك للخلف خمس مرات مع الثبات ثلاث ثوانٍ."
+      }
+    },
+    {
+      "id": "neck-turn",
+      "category": "neck",
+      "minSeconds": 20,
+      "evidence": ["osha-workprocess", "cornell-ergo"],
+      "title": {
+        "en": "Slow head turn",
+        "zh-Hans": "缓慢转头",
+        "fr": "Rotation lente de la tête",
+        "es": "Giro lento de cabeza",
+        "ru": "Повороты головы",
+        "ar": "تدوير الرأس"
+      },
+      "instruction": {
+        "en": "Turn your head slowly left, then right, staying inside a comfortable range.",
+        "zh-Hans": "慢慢向左转头，再向右转，保持在舒适范围内。",
+        "fr": "Tournez la tête lentement à gauche, puis à droite, sans forcer.",
+        "es": "Gira la cabeza despacio a la izquierda y luego a la derecha, sin forzar.",
+        "ru": "Медленно поверните голову влево, затем вправо, не выходя за зону комфорта.",
+        "ar": "أدر رأسك ببطء إلى اليسار ثم إلى اليمين ضمن نطاق مريح."
+      }
+    },
+    {
+      "id": "shoulders-squeeze",
+      "category": "shoulders",
+      "minSeconds": 20,
+      "evidence": ["niosh-breaks", "cornell-ergo"],
+      "title": {
+        "en": "Shoulder blades together",
+        "zh-Hans": "夹紧肩胛",
+        "fr": "Omoplates serrées",
+        "es": "Omóplatos juntos",
+        "ru": "Сведение лопаток",
+        "ar": "ضم لوحي الكتف"
+      },
+      "instruction": {
+        "en": "Squeeze your shoulder blades together for five seconds, five times.",
+        "zh-Hans": "两侧肩胛骨向中间夹紧五秒，重复五次。",
+        "fr": "Rapprochez les omoplates pendant cinq secondes, cinq fois.",
+        "es": "Junta los omóplatos durante cinco segundos, cinco veces.",
+        "ru": "Сведите лопатки на пять секунд, повторите пять раз.",
+        "ar": "اضمم لوحي الكتف خمس ثوانٍ، خمس مرات."
+      }
+    },
+    {
+      "id": "chest-open",
+      "category": "shoulders",
+      "minSeconds": 20,
+      "evidence": ["cornell-ergo"],
+      "title": {
+        "en": "Open your chest",
+        "zh-Hans": "打开胸腔",
+        "fr": "Ouvrir la poitrine",
+        "es": "Abrir el pecho",
+        "ru": "Раскрыть грудную клетку",
+        "ar": "افتح صدرك"
+      },
+      "instruction": {
+        "en": "Clasp your hands behind your back, lift gently, and open your chest.",
+        "zh-Hans": "双手在背后相扣，轻轻抬起，打开胸腔。",
+        "fr": "Joignez les mains dans le dos, soulevez doucement et ouvrez la poitrine.",
+        "es": "Entrelaza las manos detrás de la espalda, eleva suavemente y abre el pecho.",
+        "ru": "Сцепите руки за спиной, мягко приподнимите и раскройте грудную клетку.",
+        "ar": "شبّك يديك خلف ظهرك وارفعها بلطف وافتح صدرك."
+      }
+    },
+    {
+      "id": "wrist-stretch",
+      "category": "wrists",
+      "minSeconds": 15,
+      "evidence": ["niosh-breaks", "osha-workprocess"],
+      "title": {
+        "en": "Wrist stretch",
+        "zh-Hans": "手腕拉伸",
+        "fr": "Étirement du poignet",
+        "es": "Estiramiento de muñeca",
+        "ru": "Растяжка запястья",
+        "ar": "إطالة الرسغ"
+      },
+      "instruction": {
+        "en": "Extend one arm and gently pull the fingers down. Swap sides halfway.",
+        "zh-Hans": "伸直一只手臂，轻轻向下拉手指。一半时间后换手。",
+        "fr": "Tendez un bras et tirez doucement les doigts vers le bas. Changez de côté à mi-temps.",
+        "es": "Extiende un brazo y tira suavemente de los dedos hacia abajo. Cambia a mitad.",
+        "ru": "Вытяните руку и мягко потяните пальцы вниз. На половине времени смените руку.",
+        "ar": "امدد ذراعك واسحب الأصابع بلطف للأسفل. بدّل اليد في منتصف الوقت."
+      }
+    },
+    {
+      "id": "back-stand",
+      "category": "back",
+      "minSeconds": 20,
+      "evidence": ["cornell-ergo", "osha-workprocess"],
+      "title": {
+        "en": "Standing backbend",
+        "zh-Hans": "站姿后伸",
+        "fr": "Extension debout",
+        "es": "Extensión de pie",
+        "ru": "Прогиб стоя",
+        "ar": "تمدد الظهر واقفًا"
+      },
+      "instruction": {
+        "en": "Stand up, place your hands on your lower back, and extend gently.",
+        "zh-Hans": "站起来，双手放在下背部，轻轻向后伸展。",
+        "fr": "Levez-vous, placez les mains sur le bas du dos et étendez-vous doucement.",
+        "es": "Ponte de pie, coloca las manos en la zona lumbar y estira suavemente.",
+        "ru": "Встаньте, положите руки на поясницу и мягко прогнитесь.",
+        "ar": "قف وضع يديك على أسفل ظهرك وامتد بلطف."
+      }
+    },
+    {
+      "id": "walk",
+      "category": "legs",
+      "minSeconds": 45,
+      "evidence": ["dunstan-2012", "who-2020"],
+      "title": {
+        "en": "Walk it out",
+        "zh-Hans": "走一走",
+        "fr": "Marcher un peu",
+        "es": "Caminar",
+        "ru": "Прогулка",
+        "ar": "تحرّك قليلًا"
+      },
+      "instruction": {
+        "en": "Stand and walk until the timer ends, or do slow calf raises if you cannot move.",
+        "zh-Hans": "站起来走一走，直到计时结束；不方便走动时，做慢速提踵。",
+        "fr": "Levez-vous et marchez jusqu'à la fin du minuteur, ou faites des élévations de talons lentes.",
+        "es": "Levántate y camina hasta que termine el temporizador, o haz elevaciones de talones lentas.",
+        "ru": "Встаньте и ходите до конца таймера или медленно поднимайтесь на носки.",
+        "ar": "قف وامشِ حتى ينتهي المؤقت، أو ارفع كعبيك ببطء إن لم تستطع المشي."
+      }
+    },
+    {
+      "id": "breathe-box",
+      "category": "breath",
+      "minSeconds": 30,
+      "evidence": ["zaccaro-2018"],
+      "title": {
+        "en": "Box breathing",
+        "zh-Hans": "箱式呼吸",
+        "fr": "Respiration carrée",
+        "es": "Respiración cuadrada",
+        "ru": "Квадратное дыхание",
+        "ar": "التنفس المربّع"
+      },
+      "instruction": {
+        "en": "Breathe in for four, hold four, out for four, hold four. Repeat until the timer ends.",
+        "zh-Hans": "吸气四拍，屏息四拍，呼气四拍，屏息四拍。重复到计时结束。",
+        "fr": "Inspirez quatre temps, retenez quatre, expirez quatre, retenez quatre. Répétez jusqu'à la fin.",
+        "es": "Inhala cuatro, mantén cuatro, exhala cuatro, mantén cuatro. Repite hasta que termine.",
+        "ru": "Вдох на четыре, задержка на четыре, выдох на четыре, задержка на четыре. Повторяйте до конца.",
+        "ar": "شهيق أربعًا، حبس أربعًا، زفير أربعًا، حبس أربعًا. كرّر حتى ينتهي المؤقت."
+      }
+    },
+    {
+      "id": "breathe-sigh",
+      "category": "breath",
+      "minSeconds": 15,
+      "evidence": ["zaccaro-2018"],
+      "title": {
+        "en": "Physiological sigh",
+        "zh-Hans": "生理性叹息",
+        "fr": "Soupir physiologique",
+        "es": "Suspiro fisiológico",
+        "ru": "Физиологический вздох",
+        "ar": "تنهيدة فسيولوجية"
+      },
+      "instruction": {
+        "en": "Two short inhales through the nose, one long exhale. Repeat three times.",
+        "zh-Hans": "鼻子短吸两次，再长长呼出。重复三次。",
+        "fr": "Deux courtes inspirations par le nez, une longue expiration. Trois fois.",
+        "es": "Dos inhalaciones cortas por la nariz, una exhalación larga. Tres veces.",
+        "ru": "Два коротких вдоха носом, один длинный выдох. Повторите три раза.",
+        "ar": "شهيقان قصيران من الأنف ثم زفير طويل. كرّر ثلاث مرات."
+      }
+    },
+    {
+      "id": "posture-horizon",
+      "category": "posture",
+      "minSeconds": 15,
+      "evidence": ["osha-workprocess", "cornell-ergo"],
+      "title": {
+        "en": "Reset your posture",
+        "zh-Hans": "重置姿态",
+        "fr": "Redresser la posture",
+        "es": "Recolocar la postura",
+        "ru": "Выровнять осанку",
+        "ar": "أعد ضبط وقفتك"
+      },
+      "instruction": {
+        "en": "Stand tall, shoulders down, gaze at the horizon, and unclench your jaw.",
+        "zh-Hans": "站直，肩膀下沉，望向地平线，放松下颌。",
+        "fr": "Tenez-vous droit, épaules basses, regardez l'horizon et desserrez la mâchoire.",
+        "es": "Ponte erguido, hombros abajo, mira al horizonte y relaja la mandíbula.",
+        "ru": "Встаньте прямо, опустите плечи, смотрите на горизонт и расслабьте челюсть.",
+        "ar": "قف منتصبًا، أنزل كتفيك، انظر إلى الأفق، وأرخِ فكك."
+      }
+    }
+  ]
+}
