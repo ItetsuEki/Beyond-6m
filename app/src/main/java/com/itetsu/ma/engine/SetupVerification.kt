@@ -26,7 +26,7 @@ internal fun setupRequirements(context: Context) = SetupRequirements(
     exactAlarm = AlarmScheduler(context).exactAllowed,
 )
 
-internal enum class SetupVerificationStep { WAIT, SHOW_WINDOW, FAIL }
+internal enum class SetupVerificationStep { WAIT, SHOW_HINT, SHOW_WINDOW, FAIL }
 
 internal class SetupVerificationTimer(private val startedAt: Long) {
     private var deadline: Long? = null
@@ -35,7 +35,10 @@ internal class SetupVerificationTimer(private val startedAt: Long) {
         val target = deadline
         if (target == null) {
             if (now - startedAt >= 30_000 || !interactive) return SetupVerificationStep.FAIL
-            if (!inForeground) deadline = now + 20_000
+            if (!inForeground) {
+                deadline = now + 5_000
+                return SetupVerificationStep.SHOW_HINT
+            }
             return SetupVerificationStep.WAIT
         }
         return when {

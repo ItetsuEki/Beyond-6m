@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">若手机限制应用后台运行，请在系统电池设置里找到「六米之外」。vivo 可在「后台耗电管理」选择「允许后台耗电」。</string>
     <string name="onboarding_background_confirm">我看到了窗口</string>
     <string name="onboarding_background_failed">测试未完成。检查后台耗电设置后重试，并停在桌面等到测试窗口出现。</string>
-    <string name="onboarding_background_instructions">点「测试后台弹窗」后会自动回到手机桌面。保持亮屏解锁，约 20 秒后点「我看到了窗口」，即可返回「六米之外」。</string>
+    <string name="onboarding_background_hint">这是一次测试。请等待屏幕底部出现弹窗，然后点「我看到了窗口」返回「六米之外」。</string>
+    <string name="onboarding_background_instructions">点「测试后台弹窗」后会自动回到手机桌面。保持亮屏解锁，约 5 秒后点「我看到了窗口」，即可返回「六米之外」。</string>
     <string name="onboarding_background_passed">后台弹窗测试已通过。</string>
     <string name="onboarding_background_running">测试已启动。请保持亮屏解锁，等待测试窗口。</string>
     <string name="onboarding_background_settings">打开应用的系统设置</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">音效</string>
     <string name="settings_start_on_open">打开「六米之外」时开始会话</string>
     <string name="settings_start_sound">开始音效</string>
-    <string name="settings_stats">统计</string>
     <string name="settings_theme">外观</string>
     <string name="settings_theme_paper">纸张（白）</string>
     <string name="settings_theme_sumi">墨（黑）</string>

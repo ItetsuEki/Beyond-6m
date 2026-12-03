@@ -30,7 +30,7 @@ private enum class Page(val label: Int) {
 }
 
 @Composable
-fun SettingsScreen(app: AppContainer, settings: MaSettings, showStats: () -> Unit) {
+fun SettingsScreen(app: AppContainer, settings: MaSettings) {
     var page by rememberSaveable { mutableStateOf<Page?>(null) }
     var resetStage by rememberSaveable { mutableIntStateOf(0) }
     fun back() {
@@ -58,11 +58,12 @@ fun SettingsScreen(app: AppContainer, settings: MaSettings, showStats: () -> Uni
                 border = BorderStroke(1.dp, colors.border),
             ) {
                 Column {
-                    for ((item, icon) in entries) {
+                    entries.forEachIndexed { index, (item, icon) ->
+                        if (index > 0) {
+                            HorizontalDivider(Modifier.padding(start = 60.dp, end = 16.dp), color = colors.border)
+                        }
                         SettingsRow(item.label, icon) { page = item }
-                        HorizontalDivider(Modifier.padding(start = 60.dp, end = 16.dp), color = colors.border)
                     }
-                    SettingsRow(R.string.settings_stats, Icons.Outlined.BarChart, showStats)
                 }
             }
             TextButton(onClick = { resetStage = 1 }) { Text(stringResource(R.string.settings_reset_data)) }

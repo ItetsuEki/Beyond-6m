@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">Если телефон ограничивает работу в фоне, разрешите её в настройках батареи этого приложения.</string>
     <string name="onboarding_background_confirm">Я вижу окно</string>
     <string name="onboarding_background_failed">Проверка не завершена. Проверьте настройки батареи, повторите проверку и дождитесь окна на главном экране.</string>
-    <string name="onboarding_background_instructions">Запустите проверку, чтобы перейти на главный экран. Оставьте телефон разблокированным около 20 секунд. Подтвердите в окне, чтобы вернуться сюда.</string>
+    <string name="onboarding_background_hint">Это проверка. Дождитесь окна внизу экрана и нажмите «Я вижу окно», чтобы вернуться в Beyond 6m.</string>
+    <string name="onboarding_background_instructions">Запустите проверку, чтобы перейти на главный экран. Оставьте телефон разблокированным около 5 секунд. Подтвердите в окне, чтобы вернуться сюда.</string>
     <string name="onboarding_background_passed">Окно в фоне проверено.</string>
     <string name="onboarding_background_running">Проверка запущена. Оставьте телефон разблокированным и дождитесь окна.</string>
     <string name="onboarding_background_settings">Открыть настройки приложения</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">Звуковые эффекты</string>
     <string name="settings_start_on_open">Начинать сеанс при открытии</string>
     <string name="settings_start_sound">Звук начала</string>
-    <string name="settings_stats">Статистика</string>
     <string name="settings_theme">Оформление</string>
     <string name="settings_theme_paper">Бумага</string>
     <string name="settings_theme_sumi">Тушь</string>

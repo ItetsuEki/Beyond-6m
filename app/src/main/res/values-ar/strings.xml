@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">إذا كان الهاتف يقيّد العمل في الخلفية، فاسمح به من إعدادات بطارية هذا التطبيق.</string>
     <string name="onboarding_background_confirm">أرى النافذة</string>
     <string name="onboarding_background_failed">لم يكتمل الاختبار. تحقّق من إعدادات البطارية وأعد الاختبار وانتظر النافذة على الشاشة الرئيسية.</string>
-    <string name="onboarding_background_instructions">ابدأ الاختبار للانتقال إلى الشاشة الرئيسية. أبق الهاتف غير مقفل نحو 20 ثانية. أكّد في النافذة للعودة إلى هنا.</string>
+    <string name="onboarding_background_hint">هذا اختبار. انتظر ظهور النافذة أسفل الشاشة، ثم اضغط على «أرى النافذة» للعودة إلى Beyond 6m.</string>
+    <string name="onboarding_background_instructions">ابدأ الاختبار للانتقال إلى الشاشة الرئيسية. أبق الهاتف غير مقفل نحو 5 ثوانٍ. أكّد في النافذة للعودة إلى هنا.</string>
     <string name="onboarding_background_passed">تم التحقق من النافذة في الخلفية.</string>
     <string name="onboarding_background_running">بدأ الاختبار. أبق الهاتف غير مقفل وانتظر ظهور النافذة.</string>
     <string name="onboarding_background_settings">فتح إعدادات التطبيق</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">مؤثرات صوتية</string>
     <string name="settings_start_on_open">بدء الجلسة عند فتح Beyond 6m</string>
     <string name="settings_start_sound">صوت البداية</string>
-    <string name="settings_stats">الإحصاءات</string>
     <string name="settings_theme">المظهر</string>
     <string name="settings_theme_paper">ورقي</string>
     <string name="settings_theme_sumi">حِبري</string>

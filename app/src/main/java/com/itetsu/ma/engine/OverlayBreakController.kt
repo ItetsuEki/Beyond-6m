@@ -27,6 +27,7 @@ import com.itetsu.ma.ui.theme.MaTheme
 class OverlayBreakController(
     private val context: Context,
     private val detached: () -> Unit,
+    private val passiveHint: Boolean = false,
     private val verificationCard: (@Composable () -> Unit)? = null,
 ) {
     private data class Overlay(val manager: WindowManager, val view: ComposeView, val host: OverlayHost, val params: WindowManager.LayoutParams)
@@ -55,7 +56,7 @@ class OverlayBreakController(
                 val state by app.engine.state.collectAsState()
                 val config by app.settings.collectAsState()
                 MaTheme(config.theme) {
-                    Box(Modifier.navigationBarsPadding()) {
+                    Box(if (passiveHint) Modifier else Modifier.navigationBarsPadding()) {
                         if (verificationCard != null) verificationCard()
                         else state.currentBreak?.let {
                             val start = if (state.queuedBreak != null) ::startBreak else null
@@ -104,9 +105,18 @@ class OverlayBreakController(
         val params = window.params
         params.width = WindowManager.LayoutParams.MATCH_PARENT
         params.height = if (fullscreen) WindowManager.LayoutParams.MATCH_PARENT else WindowManager.LayoutParams.WRAP_CONTENT
-        params.gravity = if (fullscreen) Gravity.CENTER else Gravity.BOTTOM
+        params.gravity = when {
+            passiveHint -> Gravity.TOP
+            fullscreen -> Gravity.CENTER
+            else -> Gravity.BOTTOM
+        }
         params.alpha = 1f
         params.flags = WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
+        if (passiveHint) {
+            params.flags = WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
+            // Keep taps on the launcher eligible for delivery through this overlay on Android 12+.
+            params.alpha = 0.8f
+        }
         if (fullscreen) params.flags = params.flags or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS
         if (app.settings.value.keepScreenOn && app.engine.state.value.activeBreak != null) {
             params.flags = params.flags or WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON

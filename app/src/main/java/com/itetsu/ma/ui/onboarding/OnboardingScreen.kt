@@ -6,6 +6,8 @@ import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material3.*
@@ -87,8 +89,12 @@ fun OnboardingScreen(locale: String, changeLocale: (String) -> Unit, finish: () 
                     Text(stringResource(R.string.onboarding_welcome_body))
                 }
                 1 -> MaPage(stringResource(R.string.onboarding_principles)) {
+                    val colors = LocalMaColors.current
                     listOf(R.string.onboarding_point1, R.string.onboarding_point2, R.string.onboarding_point3).forEach {
-                        MaCard { Text(stringResource(it)) }
+                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(Modifier.padding(top = 9.dp).size(6.dp).background(colors.accent, CircleShape))
+                            Text(stringResource(it), style = MaterialTheme.typography.bodyLarge)
+                        }
                     }
                 }
                 2 -> MaPage(stringResource(R.string.onboarding_language_title)) {

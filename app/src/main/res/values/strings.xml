@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">If your phone limits background use, open its battery settings for this app and allow background activity.</string>
     <string name="onboarding_background_confirm">I can see the window</string>
     <string name="onboarding_background_failed">The test was not completed. Check background battery settings, start the test again, and stay on the home screen until the window appears.</string>
-    <string name="onboarding_background_instructions">Start the test to go to your phone’s home screen. Keep your phone unlocked for about 20 seconds. Confirm in the window to return here.</string>
+    <string name="onboarding_background_hint">This is a test. Wait for the window at the bottom, then tap «I can see the window» to return to Beyond 6m.</string>
+    <string name="onboarding_background_instructions">Start the test to go to your phone’s home screen. Keep your phone unlocked for about 5 seconds. Confirm in the window to return here.</string>
     <string name="onboarding_background_passed">Background window verified.</string>
     <string name="onboarding_background_running">Test started. Keep your phone unlocked and wait for the test window.</string>
     <string name="onboarding_background_settings">Open app settings</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">Sound effects</string>
     <string name="settings_start_on_open">Start session when Beyond 6m opens</string>
     <string name="settings_start_sound">Start sound</string>
-    <string name="settings_stats">Statistics</string>
     <string name="settings_theme">Appearance</string>
     <string name="settings_theme_paper">Paper</string>
     <string name="settings_theme_sumi">Sumi</string>

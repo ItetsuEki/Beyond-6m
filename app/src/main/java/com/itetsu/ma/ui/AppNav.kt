@@ -66,9 +66,7 @@ fun AppNav() {
             composable("home") { HomeScreen(app, settings, state) }
             composable("schedule") { ScheduleScreen(app, settings, state) }
             composable("stats") { StatsScreen(rememberStats(app)) }
-            composable("settings") { SettingsScreen(app, settings) {
-                nav.navigate("stats") { launchSingleTop = true }
-            } }
+            composable("settings") { SettingsScreen(app, settings) }
         }
     }
 }

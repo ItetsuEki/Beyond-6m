@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">Si tu teléfono limita el uso en segundo plano, permítelo en los ajustes de batería de esta aplicación.</string>
     <string name="onboarding_background_confirm">Veo la ventana</string>
     <string name="onboarding_background_failed">La prueba no se completó. Revisa los ajustes de batería, repite la prueba y espera la ventana en la pantalla de inicio.</string>
-    <string name="onboarding_background_instructions">Inicia la prueba para ir a la pantalla de inicio. Mantén el teléfono desbloqueado unos 20 segundos. Confirma en la ventana para volver aquí.</string>
+    <string name="onboarding_background_hint">Esta es una prueba. Espera a que aparezca la ventana abajo y toca «Veo la ventana» para volver a Beyond 6m.</string>
+    <string name="onboarding_background_instructions">Inicia la prueba para ir a la pantalla de inicio. Mantén el teléfono desbloqueado unos 5 segundos. Confirma en la ventana para volver aquí.</string>
     <string name="onboarding_background_passed">Ventana en segundo plano verificada.</string>
     <string name="onboarding_background_running">Prueba iniciada. Mantén el teléfono desbloqueado y espera la ventana.</string>
     <string name="onboarding_background_settings">Abrir ajustes de la aplicación</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">Efectos de sonido</string>
     <string name="settings_start_on_open">Iniciar al abrir Beyond 6m</string>
     <string name="settings_start_sound">Sonido de inicio</string>
-    <string name="settings_stats">Estadísticas</string>
     <string name="settings_theme">Apariencia</string>
     <string name="settings_theme_paper">Papel</string>
     <string name="settings_theme_sumi">Tinta</string>

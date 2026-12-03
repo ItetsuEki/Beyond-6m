@@ -104,7 +104,8 @@
     <string name="onboarding_background_battery">Si votre téléphone limite l’exécution en arrière-plan, autorisez-la dans les réglages de batterie de cette app.</string>
     <string name="onboarding_background_confirm">Je vois la fenêtre</string>
     <string name="onboarding_background_failed">Le test n’a pas abouti. Vérifiez les réglages de batterie, relancez le test et attendez la fenêtre sur l’écran d’accueil.</string>
-    <string name="onboarding_background_instructions">Lancez le test pour revenir à l’écran d’accueil. Gardez le téléphone déverrouillé environ 20 secondes. Confirmez dans la fenêtre pour revenir ici.</string>
+    <string name="onboarding_background_hint">Ceci est un test. Attendez la fenêtre en bas, puis touchez « Je vois la fenêtre » pour revenir dans Beyond 6m.</string>
+    <string name="onboarding_background_instructions">Lancez le test pour revenir à l’écran d’accueil. Gardez le téléphone déverrouillé environ 5 secondes. Confirmez dans la fenêtre pour revenir ici.</string>
     <string name="onboarding_background_passed">Fenêtre en arrière-plan vérifiée.</string>
     <string name="onboarding_background_running">Test lancé. Gardez le téléphone déverrouillé et attendez la fenêtre.</string>
     <string name="onboarding_background_settings">Ouvrir les réglages de l’app</string>
@@ -205,7 +206,6 @@
     <string name="settings_sound_enabled">Effets sonores</string>
     <string name="settings_start_on_open">Démarrer à l\'ouverture</string>
     <string name="settings_start_sound">Son de début</string>
-    <string name="settings_stats">Statistiques</string>
     <string name="settings_theme">Apparence</string>
     <string name="settings_theme_paper">Papier</string>
     <string name="settings_theme_sumi">Encre</string>
